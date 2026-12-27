@@ -4,11 +4,11 @@
 
 # Portfolio Ziad Yousfi
 
-<img src="https://img.shields.io/badge/React%2018-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 18" />
-<img src="https://img.shields.io/badge/Vite%205-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 5" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS%203-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 3" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="assets/badges/react-18.svg" alt="React 18" />
+<img src="assets/badges/vite-5.svg" alt="Vite 5" />
+<img src="assets/badges/tailwind-css-3.svg" alt="Tailwind CSS 3" />
+<img src="assets/badges/three.js.svg" alt="Three.js" />
+<img src="assets/badges/javascript.svg" alt="JavaScript" />
 
 </div>
 
